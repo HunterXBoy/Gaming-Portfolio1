@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusPlay | Gaming Portfolio &amp; Insights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">&#9670;</span>
+        <span>NEXUS<span class="accent">PLAY</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#pros-cons">Advantages &amp; Disadvantages</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">First Web Portfolio &bull; Gaming Edition</span>
+          <h1>
+            Level Up Your <span class="gradient-text">Digital World</span>
+          </h1>
+          <p class="hero-subtitle">
+            Welcome to my first web portfolio dedicated to the world of gaming.
+            Explore my featured game-inspired projects, creative builds, and an
+            honest breakdown of the advantages and disadvantages of gaming.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#pros-cons" class="btn btn-outline">Gaming Pros &amp; Cons</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">06+</span>
+              <span class="stat-label">Gaming Concepts</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">12</span>
+              <span class="stat-label">Key Pros &amp; Cons</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Responsive UI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Player Profile Card">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span class="card-tag">PLAYER PROFILE</span>
+          </div>
+          <div class="avatar-ring">
+            <div class="avatar-core">GG</div>
+          </div>
+          <h2>Creative Gamer &amp; Web Builder</h2>
+          <p class="player-role">UI Designer &bull; Esports Enthusiast</p>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-meta">
+                <span>Game UI / UX</span>
+                <span>90%</span>
+              </div>
+              <div class="progress"><div class="progress-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-meta">
+                <span>Strategy &amp; Teamwork</span>
+                <span>85%</span>
+              </div>
+              <div class="progress"><div class="progress-fill" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-meta">
+                <span>HTML / CSS / JS</span>
+                <span>80%</span>
+              </div>
+              <div class="progress"><div class="progress-fill" style="width: 80%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / ABOUT THIS PORTFOLIO</span>
+          <h2>Why Gaming?</h2>
+          <p>
+            Gaming is more than entertainment—it blends storytelling,
+            interactive design, competitive strategy, and global communities.
+            This first website showcases my passion for gaming and examines both
+            its benefits and its drawbacks.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon">&#127918;</div>
+            <h3>Interactive Design</h3>
+            <p>
+              Studying HUDs, menus, and feedback loops in modern games inspires
+              cleaner, more engaging web interfaces.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">&#127942;</div>
+            <h3>Competitive Spirit</h3>
+            <p>
+              Esports and ranked play teach discipline, quick decision-making,
+              and resilience under pressure.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">&#9878;&#65039;</div>
+            <h3>Balanced Perspective</h3>
+            <p>
+              Enjoying gaming responsibly means recognizing both its cognitive
+              rewards and the risks of overplaying.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / PORTFOLIO SHOWCASE</span>
+          <h2>Featured Gaming Projects</h2>
+          <p>
+            Filter through my gaming-themed concepts, UI prototypes, and
+            community tools.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All
+          </button>
+          <button class="filter-btn" data-filter="ui" role="tab" aria-selected="false">
+            Game UI
+          </button>
+          <button class="filter-btn" data-filter="esports" role="tab" aria-selected="false">
+            Esports
+          </button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+            Web App
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="ui">
+            <div class="project-banner banner-cyan">
+              <span class="project-type">Game UI</span>
+            </div>
+            <div class="project-body">
+              <h3>Cyber Arena HUD</h3>
+              <p>
+                A minimalist sci-fi heads-up display featuring health bars,
+                minimap radar, and quick-swap weapon slots.
+              </p>
+              <div class="project-tags">
+                <span>HUD Design</span>
+                <span>CSS Grid</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="esports">
+            <div class="project-banner banner-purple">
+              <span class="project-type">Esports</span>
+            </div>
+            <div class="project-body">
+              <h3>Tournament Bracket Tracker</h3>
+              <p>
+                Live match schedule and team standings board built for local
+                5v5 gaming tournaments and LAN events.
+              </p>
+              <div class="project-tags">
+                <span>Bracket UI</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-banner banner-emerald">
+              <span class="project-type">Web App</span>
+            </div>
+            <div class="project-body">
+              <h3>Indie Game Discovery Hub</h3>
+              <p>
+                A curated showcase page highlighting indie RPGs, pixel-art
+                platformers, and developer spotlights.
+              </p>
+              <div class="project-tags">
+                <span>Responsive</span>
+                <span>Cards</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ui">
+            <div class="project-banner banner-amber">
+              <span class="project-type">Game UI</span>
+            </div>
+            <div class="project-body">
+              <h3>RPG Inventory &amp; Loadout</h3>
+              <p>
+                Dark-themed character equipment screen with rarity badges, stat
+                previews, and clean grid organization.
+              </p>
+              <div class="project-tags">
+                <span>Inventory</span>
+                <span>UI Kit</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="esports">
+            <div class="project-banner banner-rose">
+              <span class="project-type">Esports</span>
+            </div>
+            <div class="project-body">
+              <h3>Player Stats Dashboard</h3>
+              <p>
+                Performance overview tracking win rates, K/D ratios, and recent
+                match history for competitive players.
+              </p>
+              <div class="project-tags">
+                <span>Analytics</span>
+                <span>Dashboard</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-banner banner-blue">
+              <span class="project-type">Web App</span>
+            </div>
+            <div class="project-body">
+              <h3>Healthy Gaming Timer</h3>
+              <p>
+                A session reminder tool encouraging 20-20-20 eye breaks,
+                hydration, and posture resets between matches.
+              </p>
+              <div class="project-tags">
+                <span>Wellness</span>
+                <span>Productivity</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages & Disadvantages of Gaming Section -->
+    <section class="section" id="pros-cons">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 / GAMING INSIGHTS</span>
+          <h2>Advantages &amp; Disadvantages of Gaming</h2>
+          <p>
+            Like any hobby or technology, gaming brings clear benefits when
+            practiced in moderation—and real downsides when habits go unchecked.
+          </p>
+        </div>
+
+        <div class="comparison-controls" role="group" aria-label="Filter advantages and disadvantages">
+          <button class="compare-btn active" data-view="both">Show Both</button>
+          <button class="compare-btn" data-view="advantages">Advantages Only</button>
+          <button class="compare-btn" data-view="disadvantages">Disadvantages Only</button>
+        </div>
+
+        <div class="comparison-grid" id="comparisonGrid">
+          <!-- Advantages Column -->
+          <div class="compare-column advantages-col" id="advantagesCol">
+            <div class="column-header">
+              <span class="col-badge pro-badge">+ ADVANTAGES</span>
+              <h3>Benefits of Gaming</h3>
+            </div>
+            <ul class="insight-list">
+              <li class="insight-item">
+                <h4>1. Sharpens Problem-Solving &amp; Strategy</h4>
+                <p>
+                  Puzzle, strategy, and RPG titles train players to analyze
+                  complex systems, plan ahead, and adapt quickly.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>2. Improves Hand-Eye Coordination</h4>
+                <p>
+                  Fast-paced action games strengthen reaction speed, spatial
+                  awareness, and fine motor precision.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>3. Builds Teamwork &amp; Communication</h4>
+                <p>
+                  Multiplayer co-op and esports teach players to collaborate,
+                  share roles, and communicate clearly under pressure.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>4. Stress Relief &amp; Creative Expression</h4>
+                <p>
+                  Immersive worlds and sandbox games offer a healthy mental break
+                  and spark creativity in art, music, and game design.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>5. Career &amp; Tech Opportunities</h4>
+                <p>
+                  Passion for gaming often leads to careers in software
+                  development, 3D modeling, streaming, and esports management.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>6. Global Social Connections</h4>
+                <p>
+                  Online communities help players make friends worldwide and
+                  connect over shared interests.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Disadvantages Column -->
+          <div class="compare-column disadvantages-col" id="disadvantagesCol">
+            <div class="column-header">
+              <span class="col-badge con-badge">&minus; DISADVANTAGES</span>
+              <h3>Drawbacks of Gaming</h3>
+            </div>
+            <ul class="insight-list">
+              <li class="insight-item">
+                <h4>1. Risk of Addiction &amp; Time Loss</h4>
+                <p>
+                  Unchecked gaming sessions can consume hours meant for
+                  studying, work, family, or personal goals.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>2. Physical Health Strain</h4>
+                <p>
+                  Sitting for long periods without breaks can cause eye strain,
+                  wrist pain, neck stiffness, and poor posture.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>3. Sleep Disruption</h4>
+                <p>
+                  Late-night matches and bright screen exposure can reduce sleep
+                  quality and leave players fatigued the next day.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>4. In-Game Spending &amp; Microtransactions</h4>
+                <p>
+                  Loot boxes, battle passes, and cosmetic shops can encourage
+                  impulsive spending if budgets aren't set.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>5. Online Toxicity &amp; Stress</h4>
+                <p>
+                  Competitive lobbies sometimes expose players to hostile chat,
+                  frustration, or burnout.
+                </p>
+              </li>
+              <li class="insight-item">
+                <h4>6. Social Isolation</h4>
+                <p>
+                  Relying solely on virtual interaction can gradually replace
+                  face-to-face friendships and outdoor activities.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="balance-banner">
+          <div>
+            <h3>The Golden Rule: Play in Balance</h3>
+            <p>
+              Set time limits, take a 5-minute stretch every hour, stay hydrated,
+              and prioritize sleep and real-life responsibilities first.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">04 / GET IN TOUCH</span>
+          <h2>Let&apos;s Connect</h2>
+          <p>
+            Have feedback on my first gaming portfolio or want to collaborate on
+            a web or gaming project? Send a message below.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Topic:</strong> Gaming Portfolio &amp; Web Design</li>
+            <li><strong>Focus:</strong> UI/UX, Esports &amp; Healthy Gaming</li>
+            <li><strong>Status:</strong> Open for Feedback &amp; Collabs</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Share your thoughts on gaming or this portfolio..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> NexusPlay &mdash; First Gaming Portfolio Website.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
